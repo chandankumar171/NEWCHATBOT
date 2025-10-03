@@ -8,7 +8,7 @@ import { FaRobot } from "react-icons/fa";
 import { LoadingBig, LoadingSmall } from "../components/Loading";
 import { IoMdSend } from "react-icons/io";
 import studentImage from "../assets/studentpic.png";
-import "../APP.css";
+import "../App.css";
 import ModelSelector from "../components/ModelSelector";
 import TypewriterText from "../components/TypewriterText";
 
